@@ -1,3 +1,12 @@
+## [4.0.11](https://github.com/forcedotcom/kit/compare/4.0.10...4.0.11) (2026-12-06)
+
+
+### Bug Fixes
+
+* **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([80899d3](https://github.com/forcedotcom/kit/commit/80899d38a7c91f190a27b36d744620a0a7f74256))
+
+
+
 ## [4.0.10](https://github.com/forcedotcom/kit/compare/4.0.9...4.0.10) (2026-11-08)
 
 
