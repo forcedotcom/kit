@@ -1,3 +1,12 @@
+## [4.0.12](https://github.com/forcedotcom/kit/compare/4.0.11...4.0.12) (2026-12-06)
+
+
+### Bug Fixes
+
+* **deps:** bump semver from 5.7.1 to 5.7.3 ([c3afa1b](https://github.com/forcedotcom/kit/commit/c3afa1bfd42e198319b55a1197f669ff987b66ba))
+
+
+
 ## [4.0.11](https://github.com/forcedotcom/kit/compare/4.0.10...4.0.11) (2026-12-06)
 
 
